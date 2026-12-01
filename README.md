@@ -5,8 +5,8 @@
 
 | № | Задание | Папка | Запуск |
 |---|---|---|---|
-| 01 | Сбалансированное BST из массива (медиана → половины → рекурсия) | [`task01-balanced-bst/`](task01-balanced-bst) | `python task01-balanced-bst/balanced_bst.py` |
-| 02 | Убывающая (max) куча из произвольного дерева + пирамидальная сортировка | [`task02-heap/`](task02-heap) | `python task02-heap/heap.py` |
+| 1 | Бинарное дерево поиска: сбалансированное BST из массива (медиана → половины → рекурсия) | [`task1-binary-tree/`](task1-binary-tree) | `python task1-binary-tree/balanced_bst.py` |
+| 2 | Куча: убывающая (max) куча из произвольного дерева + пирамидальная сортировка | [`task2-heap/`](task2-heap) | `python task2-heap/heap.py` |
 
 Требуется Python 3.10+ (используются `list[int]`, `int | None`).
 Внешних зависимостей нет.
@@ -17,10 +17,10 @@
 .
 ├── README.md
 ├── .gitignore
-├── task01-balanced-bst/
+├── task1-binary-tree/
 │   ├── README.md
 │   └── balanced_bst.py
-└── task02-heap/
+└── task2-heap/
     ├── README.md
     └── heap.py
 ```
