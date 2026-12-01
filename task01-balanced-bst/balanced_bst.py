@@ -1,11 +1,9 @@
-
+"""Сбалансированное BST из массива: медиана -> левое/правое поддерево -> рекурсия."""
 
 from __future__ import annotations
 
 from dataclasses import dataclass
 from typing import Iterable, Optional
-
-IN_ORDER = "in_order"
 
 
 @dataclass
@@ -16,6 +14,16 @@ class Node:
 
 
 def build_balanced(sorted_values: list[int], lo: int = 0, hi: Optional[int] = None) -> Optional[Node]:
+    """Строит BST минимальной высоты из ОТСОРТИРОВАННОГО массива.
+
+    Шаги:
+      1) берём медиану отрезка [lo, hi] и делаем её корнем;
+      2) всё, что левее медианы, уходит в левое поддерево,
+         всё, что правее, — в правое;
+      3) рекурсивно повторяем для половин.
+
+    Работаем по индексам, без копирования подмассивов: O(n) времени, O(log n) стека.
+    """
     if hi is None:
         hi = len(sorted_values) - 1
     if lo > hi:
@@ -31,22 +39,27 @@ def build_balanced(sorted_values: list[int], lo: int = 0, hi: Optional[int] = No
 
 
 def build_from_any(values: Iterable[int]) -> Optional[Node]:
-авнение элементов не быстрее O(n log n) в общем случае.
+    """Входной массив может быть неотсортированным: сортируем и строим.
+
+    Важно: без сортировки «медиана» не имеет смысла — BST требует порядка,
+    а сравнение элементов не быстрее O(n log n) в общем случае.
+    """
     data = sorted(values)
     return build_balanced(data)
 
 
 def in_order(node: Optional[Node]) -> list[int]:
+    """Симметричный обход: для корректного BST даёт отсортированный массив."""
     out: list[int] = []
-
-    def walk(n: Optional[Node]) -> None:
-        if n is None:
-            return
-        walk(n.left)
-        out.append(n.value)
-        walk(n.right)
-
-    walk(node)
+    stack: list[Node] = []
+    current = node
+    while stack or current is not None:
+        while current is not None:
+            stack.append(current)
+            current = current.left
+        current = stack.pop()
+        out.append(current.value)
+        current = current.right
     return out
 
 
@@ -58,6 +71,7 @@ def height(node: Optional[Node]) -> int:
 
 
 def is_bst(node: Optional[Node], low: float = float("-inf"), high: float = float("inf")) -> bool:
+    """Проверка BST с допуском дубликатов (слева <=, справа >=)."""
     if node is None:
         return True
     if not (low <= node.value <= high):
@@ -72,16 +86,21 @@ def _self_test() -> None:
         assert in_order(root) == expected, (values, in_order(root))
         assert is_bst(root), values
         if expected:
+            # Минимально возможная высота (в рёбрах) = ceil(log2(n + 1)) - 1
             n = len(expected)
             min_h = n.bit_length() - 1
             assert height(root) == min_h, (values, height(root), min_h)
         print(f"n={len(expected):>2}  height={height(root):>2}  root={getattr(root, 'value', None)!r}  ok")
 
 
-if __name__ == "__main__":
-    _self_test()
-
+def _demo() -> None:
+    # Пример: 1..15 -> идеально сбалансированное дерево
     root = build_from_any(range(1, 16))
     print("\nКорень (=медиана):", root.value)
     print("Слева:", [n.value for n in (root.left, root.left.left, root.left.right)])
     print("Справа:", [n.value for n in (root.right, root.right.left, root.right.right)])
+
+
+if __name__ == "__main__":
+    _self_test()
+    _demo()
