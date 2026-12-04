@@ -5,9 +5,9 @@
 
 | № | Задание | Папка | Запуск |
 |---|---|---|---|
-| 1 | Бинарное дерево поиска: сбалансированное BST из массива (медиана → половины → рекурсия) | [`task1-binary-tree/`](task1-binary-tree) | `python task1-binary-tree/balanced_bst.py` |
-| 2 | Куча: убывающая (max) куча из произвольного дерева + пирамидальная сортировка | [`task2-heap/`](task2-heap) | `python task2-heap/heap.py` |
-| 3 | Топологическая сортировка: алгоритм Кана (BFS по входящим степеням) | [`task3-sorting/`](task3-sorting) | `python task3-sorting/toposort.py` |
+| 1 | Бинарное дерево поиска: сбалансированное BST из массива (медиана → половины → рекурсия) | [`task-binary-tree/`](task-binary-tree) | `python task-binary-tree/balanced_bst.py` |
+| 2 | Куча: убывающая (max) куча из произвольного дерева + пирамидальная сортировка | [`task-heap/`](task-heap) | `python task-heap/heap.py` |
+| 3 | Топологическая сортировка: алгоритм Кана (BFS по входящим степеням) | [`task-sorting/`](task-sorting) | `python task-sorting/toposort.py` |
 
 Требуется Python 3.10+ (используются `list[int]`, `int | None`).
 Внешних зависимостей нет.
@@ -18,13 +18,13 @@
 .
 ├── README.md
 ├── .gitignore
-├── task1-binary-tree/
+├── task-binary-tree/
 │   ├── README.md
 │   └── balanced_bst.py
-├── task2-heap/
+├── task-heap/
 │   ├── README.md
 │   └── heap.py
-└── task3-sorting/
+└── task-sorting/
     ├── README.md
     └── toposort.py
 ```

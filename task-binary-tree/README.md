@@ -33,7 +33,7 @@ build(a, lo, hi):
 ## Запуск
 
 ```bash
-python task1-binary-tree/balanced_bst.py
+python task-binary-tree/balanced_bst.py
 ```
 
 Самотесты проверяют: корректность BST, совпадение in-order с отсортированным

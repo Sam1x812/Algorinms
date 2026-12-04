@@ -64,7 +64,7 @@ heapsort(a):
 ## Запуск
 
 ```bash
-python task2-heap/heap.py
+python task-heap/heap.py
 ```
 
 Вывод:

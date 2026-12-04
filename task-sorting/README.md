@@ -104,7 +104,7 @@ edges = [("math", "physics"), ("math", "algorithms")]
 ## Запуск
 
 ```bash
-python task3-sorting/toposort.py
+python task-sorting/toposort.py
 ```
 
 Вывод:
