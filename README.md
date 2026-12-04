@@ -10,6 +10,7 @@
 | 3 | Топологическая сортировка: алгоритм Кана (BFS по входящим степеням) | [`task-sorting/`](task-sorting) | `python task-sorting/toposort.py` |
 | 4 | Очередь с приоритетом на двоичной куче | [`task-priority-queue/`](task-priority-queue) | `python task-priority-queue/priority_queue.py` |
 | 5 | Повторения в массиве (4 подхода) + хеш-таблица: открытая и закрытая адресация | [`task-duplicates-hashing/`](task-duplicates-hashing) | `python task-duplicates-hashing/solutions.py` |
+| 6 | Задержки в сети: кратчайшие пути от всех точек входа за O(r) | [`task-network-delays/`](task-network-delays) | `python task-network-delays/network_delays.py` |
 
 Требуется Python 3.10+ (используются `list[int]`, `int | None`).
 Внешних зависимостей нет.
@@ -32,7 +33,10 @@
 ├── task-priority-queue/
 │   ├── README.md
 │   └── priority_queue.py
-└── task-duplicates-hashing/
+├── task-duplicates-hashing/
+│   ├── README.md
+│   └── solutions.py
+└── task-network-delays/
     ├── README.md
-    └── solutions.py
+    └── network_delays.py
 ```
