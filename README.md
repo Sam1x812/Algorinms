@@ -13,6 +13,7 @@
 | 6 | Задержки в сети: кратчайшие пути от всех точек входа за O(r) | [`task-network-delays/`](task-network-delays) | `python task-network-delays/network_delays.py` |
 | 7 | Алгоритм Прима: минимальное остовное дерево | [`task-prim/`](task-prim) | `python task-prim/prim.py` |
 | 8 | Алгоритм Краскала: минимальное остовное дерево через DSU | [`task-kruskal/`](task-kruskal) | `python task-kruskal/kruskal.py` |
+| 9 | Алгоритм Беллмана — Форда: кратчайшие пути с отрицательными весами | [`task-bellman-ford/`](task-bellman-ford) | `python task-bellman-ford/bellman_ford.py` |
 
 Требуется Python 3.10+ (используются `list[int]`, `int | None`).
 Внешних зависимостей нет.
@@ -44,7 +45,10 @@
 ├── task-prim/
 │   ├── README.md
 │   └── prim.py
-└── task-kruskal/
+├── task-kruskal/
+│   ├── README.md
+│   └── kruskal.py
+└── task-bellman-ford/
     ├── README.md
-    └── kruskal.py
+    └── bellman_ford.py
 ```
