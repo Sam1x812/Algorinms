@@ -14,6 +14,7 @@
 | 7 | Алгоритм Прима: минимальное остовное дерево | [`task-prim/`](task-prim) | `python task-prim/prim.py` |
 | 8 | Алгоритм Краскала: минимальное остовное дерево через DSU | [`task-kruskal/`](task-kruskal) | `python task-kruskal/kruskal.py` |
 | 9 | Алгоритм Беллмана — Форда: кратчайшие пути с отрицательными весами | [`task-bellman-ford/`](task-bellman-ford) | `python task-bellman-ford/bellman_ford.py` |
+| 10 | Алгоритм Флойда — Уоршелла: все пары кратчайших путей | [`task-floyd-warshall/`](task-floyd-warshall) | `python task-floyd-warshall/floyd_warshall.py` |
 
 Требуется Python 3.10+ (используются `list[int]`, `int | None`).
 Внешних зависимостей нет.
@@ -48,7 +49,10 @@
 ├── task-kruskal/
 │   ├── README.md
 │   └── kruskal.py
-└── task-bellman-ford/
+├── task-bellman-ford/
+│   ├── README.md
+│   └── bellman_ford.py
+└── task-floyd-warshall/
     ├── README.md
-    └── bellman_ford.py
+    └── floyd_warshall.py
 ```
