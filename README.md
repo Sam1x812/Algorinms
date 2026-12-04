@@ -11,6 +11,7 @@
 | 4 | Очередь с приоритетом на двоичной куче | [`task-priority-queue/`](task-priority-queue) | `python task-priority-queue/priority_queue.py` |
 | 5 | Повторения в массиве (4 подхода) + хеш-таблица: открытая и закрытая адресация | [`task-duplicates-hashing/`](task-duplicates-hashing) | `python task-duplicates-hashing/solutions.py` |
 | 6 | Задержки в сети: кратчайшие пути от всех точек входа за O(r) | [`task-network-delays/`](task-network-delays) | `python task-network-delays/network_delays.py` |
+| 7 | Алгоритм Прима: минимальное остовное дерево | [`task-prim/`](task-prim) | `python task-prim/prim.py` |
 
 Требуется Python 3.10+ (используются `list[int]`, `int | None`).
 Внешних зависимостей нет.
@@ -36,7 +37,10 @@
 ├── task-duplicates-hashing/
 │   ├── README.md
 │   └── solutions.py
-└── task-network-delays/
+├── task-network-delays/
+│   ├── README.md
+│   └── network_delays.py
+└── task-prim/
     ├── README.md
-    └── network_delays.py
+    └── prim.py
 ```
