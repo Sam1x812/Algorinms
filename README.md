@@ -8,6 +8,7 @@
 | 1 | Бинарное дерево поиска: сбалансированное BST из массива (медиана → половины → рекурсия) | [`task-binary-tree/`](task-binary-tree) | `python task-binary-tree/balanced_bst.py` |
 | 2 | Куча: убывающая (max) куча из произвольного дерева + пирамидальная сортировка | [`task-heap/`](task-heap) | `python task-heap/heap.py` |
 | 3 | Топологическая сортировка: алгоритм Кана (BFS по входящим степеням) | [`task-sorting/`](task-sorting) | `python task-sorting/toposort.py` |
+| 4 | Очередь с приоритетом на двоичной куче | [`task-priority-queue/`](task-priority-queue) | `python task-priority-queue/priority_queue.py` |
 
 Требуется Python 3.10+ (используются `list[int]`, `int | None`).
 Внешних зависимостей нет.
@@ -24,7 +25,10 @@
 ├── task-heap/
 │   ├── README.md
 │   └── heap.py
-└── task-sorting/
+├── task-sorting/
+│   ├── README.md
+│   └── toposort.py
+└── task-priority-queue/
     ├── README.md
-    └── toposort.py
+    └── priority_queue.py
 ```
