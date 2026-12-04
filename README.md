@@ -12,6 +12,7 @@
 | 5 | Повторения в массиве (4 подхода) + хеш-таблица: открытая и закрытая адресация | [`task-duplicates-hashing/`](task-duplicates-hashing) | `python task-duplicates-hashing/solutions.py` |
 | 6 | Задержки в сети: кратчайшие пути от всех точек входа за O(r) | [`task-network-delays/`](task-network-delays) | `python task-network-delays/network_delays.py` |
 | 7 | Алгоритм Прима: минимальное остовное дерево | [`task-prim/`](task-prim) | `python task-prim/prim.py` |
+| 8 | Алгоритм Краскала: минимальное остовное дерево через DSU | [`task-kruskal/`](task-kruskal) | `python task-kruskal/kruskal.py` |
 
 Требуется Python 3.10+ (используются `list[int]`, `int | None`).
 Внешних зависимостей нет.
@@ -40,7 +41,10 @@
 ├── task-network-delays/
 │   ├── README.md
 │   └── network_delays.py
-└── task-prim/
+├── task-prim/
+│   ├── README.md
+│   └── prim.py
+└── task-kruskal/
     ├── README.md
-    └── prim.py
+    └── kruskal.py
 ```
