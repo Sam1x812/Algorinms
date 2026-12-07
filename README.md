@@ -16,6 +16,7 @@
 | 9 | Алгоритм Беллмана — Форда: кратчайшие пути с отрицательными весами | [`task-bellman-ford/`](task-bellman-ford) | `python task-bellman-ford/bellman_ford.py` |
 | 10 | Алгоритм Флойда — Уоршелла: все пары кратчайших путей | [`task-floyd-warshall/`](task-floyd-warshall) | `python task-floyd-warshall/floyd_warshall.py` |
 | 11 | Итоговая практическая работа 2: задачи на хэш-таблицы (слова из первой строки, Two Sum) | [`task-final-practical-work-2/`](task-final-practical-work-2) | `python task-final-practical-work-2/hash_tables.py` |
+| 12 | Итоговая практическая работа 3: жадная раскраска графа и поиск максимальной клики | [`task-final-practical-work-3/`](task-final-practical-work-3) | `python task-final-practical-work-3/graph_algorithms.py` |
 
 Требуется Python 3.10+ (используются `list[int]`, `int | None`).
 Внешних зависимостей нет.
@@ -56,7 +57,10 @@
 ├── task-floyd-warshall/
 │   ├── README.md
 │   └── floyd_warshall.py
-└── task-final-practical-work-2/
+├── task-final-practical-work-2/
+│   ├── README.md
+│   └── hash_tables.py
+└── task-final-practical-work-3/
     ├── README.md
-    └── hash_tables.py
+    └── graph_algorithms.py
 ```
