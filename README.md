@@ -15,6 +15,7 @@
 | 8 | Алгоритм Краскала: минимальное остовное дерево через DSU | [`task-kruskal/`](task-kruskal) | `python task-kruskal/kruskal.py` |
 | 9 | Алгоритм Беллмана — Форда: кратчайшие пути с отрицательными весами | [`task-bellman-ford/`](task-bellman-ford) | `python task-bellman-ford/bellman_ford.py` |
 | 10 | Алгоритм Флойда — Уоршелла: все пары кратчайших путей | [`task-floyd-warshall/`](task-floyd-warshall) | `python task-floyd-warshall/floyd_warshall.py` |
+| 11 | Итоговая практическая работа 2: задачи на хэш-таблицы (слова из первой строки, Two Sum) | [`task-final-practical-work-2/`](task-final-practical-work-2) | `python task-final-practical-work-2/hash_tables.py` |
 
 Требуется Python 3.10+ (используются `list[int]`, `int | None`).
 Внешних зависимостей нет.
@@ -52,7 +53,10 @@
 ├── task-bellman-ford/
 │   ├── README.md
 │   └── bellman_ford.py
-└── task-floyd-warshall/
+├── task-floyd-warshall/
+│   ├── README.md
+│   └── floyd_warshall.py
+└── task-final-practical-work-2/
     ├── README.md
-    └── floyd_warshall.py
+    └── hash_tables.py
 ```
